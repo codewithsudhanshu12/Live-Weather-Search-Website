@@ -10,8 +10,8 @@ function App() {
       </div>
       <div className="footer-info">
          Developed by{" "}
-        <a target="_blank" href="https://www.linkedin.com/in/ayush-jaiswal-499009226/">
-          Ayush Jaiswal
+        <a target="_blank" href="https://www.linkedin.com/in/sudhanshu-kumar-jha-b209463a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+          Sudhanshu kumar Jha
         </a>{" "}
       </div>
     </React.Fragment>
